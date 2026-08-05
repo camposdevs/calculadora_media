@@ -64,4 +64,4 @@ Execute o projeto:
 - [ ] Mostrar a maior nota
 - [ ] Mostrar a menor nota
 - [ ] Informar quantos pontos faltaram para aprovação
-- [ ] Reprovar um aluno"# calculadora_media" 
+- [ ] Reprovar um aluno
