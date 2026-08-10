@@ -60,8 +60,8 @@ Execute o projeto:
 
 ### Desafio
 
-- [ ] Adicionar uma quarta nota
-- [ ] Mostrar a maior nota
-- [ ] Mostrar a menor nota
+- [X] Adicionar uma quarta nota
+- [X] Mostrar a maior nota
+- [X] Mostrar a menor nota
 - [ ] Informar quantos pontos faltaram para aprovação
-- [ ] Reprovar um aluno
+- [X] Reprovar um aluno
