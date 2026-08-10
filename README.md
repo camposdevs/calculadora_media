@@ -63,5 +63,5 @@ Execute o projeto:
 - [X] Adicionar uma quarta nota
 - [X] Mostrar a maior nota
 - [X] Mostrar a menor nota
-- [ ] Informar quantos pontos faltaram para aprovação
+- [X] Informar quantos pontos faltaram para aprovação
 - [X] Reprovar um aluno
